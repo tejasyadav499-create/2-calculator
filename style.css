@@ -1,0 +1,89 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;background-color: darkgrey;
+}
+#container{
+    width: 1000px;
+    height: 550px;
+    background-image: linear-gradient(to left,red,blue,cyan);
+    margin: 20px auto;
+
+}
+#calculator{
+    width: 320px;
+    height: 520px;
+    background-color: darkseagreen;
+    margin: 0 auto;
+    top: 20px;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 4px 8px 6px honeydew;
+}
+#result{
+    height: 120px;
+
+}
+#history{
+    text-align: right;
+    height: 20px;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: khaki;
+}
+#output{
+    text-align: right;
+    height: 60px;
+    margin: 10px 20px;
+    font-size: 30px;
+
+}
+#keybord{
+    height: 400px;
+
+}
+.oprator,.number,.empty{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 15px;
+
+}
+.number,.empty{
+    background-color: darkslategrey;
+
+}
+.number,.oprator{
+    cursor: pointer;
+
+}
+.oprator:active,.number:active{
+    font-size: 13px;
+
+}
+.oprator:focus,.number:focus,.empty:focus{
+    outline: 0;
+}
+button:nth-child(4){
+    font-size: 20px;
+    background-color: rgb(55, 182, 182) ;
+}
+button:nth-child(8){
+    font-size: 20px;
+    background-color:deepskyblue;
+
+}
+button:nth-child(12){
+    font-size: 20px;
+    background-color: lightsalmon;
+}
+button:nth-child(16){
+    font-size: 20px;
+    background-color: gold;
+}
+button:nth-child(20){
+    background-color: lab(lightness a b);
+    font-size: 20PX;
+}
