@@ -1,20 +1,20 @@
 function GetHistory() {
-    return document.getElementById('history-value').innerText;
+    return document.getElementById("history-value").innerText;
 }
 function PrintHistory(num) {
-    document.getElementById('history-value').innerText = num;
+    document.getElementById("history-value").innerText = num;
 }
 function GetOutput() {
-    return document.getElementById('output-value').innerText;
+    return document.getElementById("output-value").innerText;
 }
 function printOutput(num) {
     if (num == "") {
-        document.getElementById('output-value').innerText = num;
+        document.getElementById("output-value").innerText = num;
     }   
     else {
-        document.getElementById('output-value').innerText = getFormattedNumber(num);
+        document.getElementById("output-value").innerText = getFormattedNumber(num);
     }
-    
+
 }
 function getFormattedNumber(num) {
     if (num == "-") {
@@ -22,50 +22,50 @@ function getFormattedNumber(num) {
     } 
     var n = Number(num);
     var value = n.toLocaleString("en");
-    return= value;
+    return value;
 } 
-function reaverseNumberFormat(num) {
-    return Number(num.replace(/,/g, ''));
+function reverseNumberFormat(num) {
+    return Number(num.replace(/,/g,''));
 }
 var oprator = document.getElementsByClassName("oprator");
-var i = 0; i < oprator.length; i++) {
+for (var i = 0; i < oprator.length; i++) {
     oprator[i].addEventListener('click', function () {
         if (this.id == "clear") {
-            PrintHistory("");
+            printHistory("");
             printOutput("");
         }
         else if (this.id == "backspace") {
-            var output = GetOutput().toString();
+            var output = reverseNumberFormat(GetOutput()).toString();
             if (output) {
                 output = output.substr(0, output.length - 1);
                 printOutput(output);
             }
         }
         else {
-            var output = GetOutput();
-            var history = GetHistory();
+            var output = getOutput();
+            var history = getHistory();
             if (output == "" && history != "") {
                 if (isNaN(history[history.length - 1])) {
                     history = history.substr(0, history.length - 1);
                 }
             }
             if (output != "" || history != "") {
-                output = output == "" ? output : reaverseNumberFormat(output);
+                output = output == "" ? output : reverseNumberFormat(output);
                 history = history + output;
                 if (this.id == "=") {
                     var result = eval(history);
                     printOutput(result);
-                    PrintHistory("");
+                    printHistory("");
                 }
                 else {
-                    history = this.id;
-                    PrintHistory(history);
+                    history = history + this.id;
+                    printHistory(history);
                     printOutput("");
 
-                };
+                }
             }
         }
-    }
+    });
 }
 var number = document.getElementsByClassName("number");
 
