@@ -35,7 +35,7 @@ for (var i = 0; i < oprator.length; i++) {
             printOutput("");
         }
         else if (this.id == "backspace") {
-            var output = reverseNumberFormat(GetOutput()).toString();
+            var output = reverseNumberFormat(getOutput()).toString();
             if (output) {
                 output = output.substr(0, output.length - 1);
                 printOutput(output);
