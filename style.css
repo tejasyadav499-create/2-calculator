@@ -4,7 +4,7 @@ body{
 #container{
     width: 1000px;
     height: 550px;
-    background-image: linear-gradient(to left,red,blue,cyan);
+    background-image: linear-gradient(to left,blue,green);
     margin: 20px auto;
 
 }
@@ -16,7 +16,7 @@ body{
     top: 20px;
     position: relative;
     border-radius: 5px;
-    box-shadow: 4px 8px 6px honeydew;
+    box-shadow: 4px 8px 6px rgb(92, 219, 92);
 }
 #result{
     height: 120px;
@@ -52,7 +52,7 @@ body{
 
 }
 .number,.empty{
-    background-color: darkslategrey;
+    background-color: rgb(24, 214, 214);
 
 }
 .number,.oprator{
