@@ -1,10 +1,10 @@
-function GetHistory() {
+function getHistory() {
     return document.getElementById("history-value").innerText;
 }
-function PrintHistory(num) {
+function printHistory(num) {
     document.getElementById("history-value").innerText = num;
 }
-function GetOutput() {
+function getOutput() {
     return document.getElementById("output-value").innerText;
 }
 function printOutput(num) {
